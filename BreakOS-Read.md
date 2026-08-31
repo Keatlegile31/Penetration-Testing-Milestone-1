@@ -13,7 +13,7 @@ To deploy this project run command
 ```
 
 
-## More Information
+## Code Explanation
 
 Sudo: Executes the command with root privileges.
 
